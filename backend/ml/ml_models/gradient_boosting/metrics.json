@@ -1,0 +1,11 @@
+{
+    "Model": "gradient_boosting",
+    "Model Size (MB)": 0.63,
+    "Accuracy": 0.991,
+    "Precision": 0.9909835008835703,
+    "Recall": 0.991,
+    "F1 Score": 0.9909841760146549,
+    "MAE": 6.73630652143609,
+    "Training Time (s)": 4.02641690056771,
+    "Prediction Time (s)": 0.008686300367116928
+}

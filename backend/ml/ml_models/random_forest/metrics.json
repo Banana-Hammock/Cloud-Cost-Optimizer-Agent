@@ -1,0 +1,11 @@
+{
+    "Model": "random_forest",
+    "Model Size (MB)": 177.28,
+    "Accuracy": 0.9865,
+    "Precision": 0.9866778710247588,
+    "Recall": 0.9865,
+    "F1 Score": 0.9865557351431168,
+    "MAE": 6.100902692469312,
+    "Training Time (s)": 1.0058581000193954,
+    "Prediction Time (s)": 0.031664700247347355
+}

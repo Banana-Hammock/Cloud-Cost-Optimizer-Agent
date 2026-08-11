@@ -1,0 +1,11 @@
+{
+    "Model": "xgboost",
+    "Model Size (MB)": 0.9,
+    "Accuracy": 0.993,
+    "Precision": 0.9930440692493301,
+    "Recall": 0.993,
+    "F1 Score": 0.9929597219571165,
+    "MAE": 6.699010775429011,
+    "Training Time (s)": 0.2508044997230172,
+    "Prediction Time (s)": 0.011432000435888767
+}

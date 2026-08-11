@@ -1,0 +1,11 @@
+timestamp,cloud_provider,resource_id,resource_name,resource_type,cpu_avg_percent,cpu_max_percent,memory_avg_percent,memory_max_percent,network_in_gbps,network_out_gbps,disk_read_iops,disk_write_iops,running_hours_last_7d
+2024-06-07T00:00:00Z,AWS,i-0a1b2c3d4e5f,prod-api-server-01,EC2 t3.xlarge,72.4,95.1,68.2,82,1.2,0.8,450,320,168
+2024-06-07T00:00:00Z,AWS,i-0f9e8d7c6b5a,dev-test-runner-01,EC2 m5.large,2.1,8.4,11,22.3,0.01,0.01,12,8,168
+2024-06-07T00:00:00Z,AWS,i-0dead0001234,old-staging-box,EC2 m5.2xlarge,1.4,3.2,8.5,12.1,0.002,0.001,5,3,168
+2024-06-07T00:00:00Z,AWS,db-PROD-MYSQL-01,prod-mysql-primary,RDS db.r5.2xlarge,38.2,72,61.4,75,0.3,0.2,1200,900,168
+2024-06-07T00:00:00Z,AWS,vol-0aabbccdd1122,orphan-data-vol-1,EBS gp2,0,0,0,0,0,0,0,0,0
+2024-06-07T00:00:00Z,AWS,vol-0eeff00112233,orphan-data-vol-2,EBS gp2,0,0,0,0,0,0,0,0,0
+2024-06-07T00:00:00Z,GCP,instance-001,prod-ml-training-vm,GCE n2-highmem-8,88.3,99.2,91,97.5,0.5,0.3,800,600,120
+2024-06-07T00:00:00Z,Azure,vm-dev-frontend-02,dev-frontend-vm,Azure Standard_D4s_v3,3.8,9.2,15,28,0.02,0.01,20,15,168
+2024-06-07T00:00:00Z,Azure,sql-prod-crm-db,prod-crm-sql,Azure SQL Business Critical,44.5,68,55,72,0.4,0.2,950,700,168
+2024-06-07T00:00:00Z,Azure,disk-0012,unattached-premium-disk,Azure Premium SSD,0,0,0,0,0,0,0,0,0

@@ -1,0 +1,23 @@
+date,account_id,cloud_provider,service,region,resource_id,resource_name,resource_type,cost_usd,usage_quantity,usage_unit,tags_env,tags_team
+6/1/2024,123456789,AWS,EC2,us-east-1,i-0a1b2c3d4e5f,prod-api-server-01,t3.xlarge,45.6,744,hours,production,platform
+6/1/2024,123456789,AWS,EC2,us-east-1,i-0f9e8d7c6b5a,dev-test-runner-01,m5.large,12.4,744,hours,development,data
+6/1/2024,123456789,AWS,EC2,us-east-1,i-0dead0001234,old-staging-box,m5.2xlarge,38.2,744,hours,staging,platform
+6/1/2024,123456789,AWS,RDS,us-east-1,db-PROD-MYSQL-01,prod-mysql-primary,db.r5.2xlarge,290,744,hours,production,data
+6/1/2024,123456789,AWS,S3,us-east-1,my-backup-bucket-2019,legacy-backup-store,Standard,52.3,1846,GB-months,production,platform
+6/1/2024,123456789,AWS,EBS,us-east-1,vol-0aabbccdd1122,orphan-data-vol-1,gp2,18,600,GB-months,unknown,unknown
+6/1/2024,123456789,AWS,EBS,us-east-1,vol-0eeff00112233,orphan-data-vol-2,gp2,9,300,GB-months,unknown,unknown
+6/1/2024,987654321,GCP,Compute Engine,us-central1,instance-001,prod-ml-training-vm,n2-highmem-8,312,744,hours,production,ml
+6/1/2024,987654321,GCP,Cloud Storage,us-central1,ml-artifacts-bucket,ml-model-artifacts,Nearline,8.4,700,GB-months,production,ml
+6/1/2024,987654321,GCP,BigQuery,us-central1,project/analytics-bq,analytics-warehouse,Flat-rate,420,1,slot-month,production,analytics
+6/1/2024,111222333,Azure,Virtual Machines,eastus,vm-dev-frontend-02,dev-frontend-vm,Standard_D4s_v3,88.5,744,hours,development,frontend
+6/1/2024,111222333,Azure,SQL Database,eastus,sql-prod-crm-db,prod-crm-sql,Business Critical,640,744,hours,production,crm
+6/1/2024,111222333,Azure,Disk Storage,eastus,disk-0012,unattached-premium-disk,Premium SSD,24,512,GB-months,unknown,unknown
+6/2/2024,123456789,AWS,EC2,us-east-1,i-0a1b2c3d4e5f,prod-api-server-01,t3.xlarge,45.6,744,hours,production,platform
+6/2/2024,123456789,AWS,EC2,us-east-1,i-0f9e8d7c6b5a,dev-test-runner-01,m5.large,12.4,744,hours,development,data
+6/2/2024,123456789,AWS,EC2,us-east-1,i-0dead0001234,old-staging-box,m5.2xlarge,38.2,744,hours,staging,platform
+6/2/2024,123456789,AWS,Lambda,us-east-1,arn:aws:lambda:us-east-1:123:function:image-resizer,image-resizer-fn,arm64,1.2,180000,invocations,production,media
+6/2/2024,123456789,AWS,Lambda,us-east-1,arn:aws:lambda:us-east-1:123:function:report-gen,report-gen-fn,x86_64,8.9,52000,invocations,production,analytics
+6/2/2024,987654321,GCP,Compute Engine,us-central1,instance-001,prod-ml-training-vm,n2-highmem-8,312,744,hours,production,ml
+6/3/2024,123456789,AWS,EC2,us-east-1,i-0a1b2c3d4e5f,prod-api-server-01,t3.xlarge,182,744,hours,production,platform
+6/3/2024,123456789,AWS,RDS,us-east-1,db-PROD-MYSQL-01,prod-mysql-primary,db.r5.2xlarge,290,744,hours,production,data
+6/3/2024,987654321,GCP,Compute Engine,us-central1,instance-001,prod-ml-training-vm,n2-highmem-8,312,744,hours,production,ml
